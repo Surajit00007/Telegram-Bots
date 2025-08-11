@@ -1,0 +1,9 @@
+python-telegram-bot==20.5
+Flask==2.2.5
+flask-socketio==5.3.5
+requests==2.31.0
+python-dotenv==1.0.0
+pydub==0.25.1
+SpeechRecognition==3.11.0
+transformers==4.35.0        
+torch                      
